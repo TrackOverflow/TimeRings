@@ -4,11 +4,11 @@ import {
 import { parseDateInput } from './life-config.js';
 
 export const DIMENSIONS = [
-  { key: 'day',   label: '今日', radius: 40,  color: '#d98c6a' },
-  { key: 'week',  label: '本周', radius: 68,  color: '#c9a14a' },
-  { key: 'month', label: '本月', radius: 96,  color: '#7a9a7e' },
-  { key: 'year',  label: '今年', radius: 124, color: '#5f7d99' },
-  { key: 'life',  label: '一生', radius: 152, color: '#7a6f8a' },
+  { key: 'day',   label: '今日', radius: 80,  color: '#d98c6a' },
+  { key: 'week',  label: '本周', radius: 102, color: '#c9a14a' },
+  { key: 'month', label: '本月', radius: 124, color: '#7a9a7e' },
+  { key: 'year',  label: '今年', radius: 146, color: '#5f7d99' },
+  { key: 'life',  label: '一生', radius: 168, color: '#7a6f8a' },
 ];
 
 export function computeState(now, life) {
